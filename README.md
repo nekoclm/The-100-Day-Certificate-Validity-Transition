@@ -47,7 +47,7 @@ This repository provides a **living, practitioner-focused checklist and architec
 
 ## Repository Contents
 
-* [`100daycertvalidity.checklist.md`](./100daycertvalidity.checklist.odt) — LibreOffice Writer version of the checklist 
+* [`100daycertvalidity.checklist.odt`](./100daycertvalidity.checklist.odt) — LibreOffice Writer version of the checklist 
 * [`100daycertvalidity.checklist.docx`](./100daycertvalidity.checklist.docx) / `.pdf` — Formatted document edition for offline sharing and internal distribution
 
 ---
